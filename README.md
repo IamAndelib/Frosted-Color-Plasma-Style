@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo/logo.svg" alt="Frosted Color Plasma logo" width="128">
+</p>
+
 # Frosted Color Plasma
 
 A Plasma style for KDE Plasma 6 that looks like Valve's Vapor theme but follows your own colors. Change your wallpaper, accent color or color scheme, and the panel, launcher and widgets change with it.
@@ -61,6 +65,7 @@ Tested on Plasma 6.8.
 
 ```
 Frosted-Breeze/   the style itself
+logo/             the logo as SVG and PNG, with its design brief
 screenshots/      images used here and on the KDE Store
 scripts/
   install.sh      install the style for your user
