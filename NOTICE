@@ -12,3 +12,6 @@ Based on the Breeze Plasma style from libplasma, by the KDE Visual Design Group
 Files changed from Breeze (December 2026):
   widgets/button.svgz           inset hover and pressed shapes for flat buttons
   widgets/plasmoidheading.svgz  header and footer backgrounds made transparent
+  widgets/tooltip.svgz and
+  translucent/widgets/tooltip.svgz
+                                inset by 8px so tooltips float off the panel
