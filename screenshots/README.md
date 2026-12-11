@@ -1,6 +1,6 @@
 # Screenshots
 
-Frosted Breeze 2.4.0 on Plasma 6.8, with the Vapor color scheme and the accent color taken from the wallpaper.
+Frosted Color Plasma on Plasma 6.8, with the Vapor color scheme and the accent color taken from the wallpaper.
 
 ![Application launcher and calendar](1-desktop.png)
 ![Desktop widgets and a notification](2-widgets.png)
