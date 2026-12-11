@@ -1,0 +1,14 @@
+Frosted Breeze - a Plasma style for KDE Plasma
+Copyright (C) 2026 Andelib
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. See the LICENSE file for the full text.
+
+Based on the Breeze Plasma style from libplasma, by the KDE Visual Design Group
+<https://invent.kde.org/plasma/libplasma>, licensed under the LGPL.
+
+Files changed from Breeze (December 2026):
+  widgets/button.svgz           inset hover and pressed shapes for flat buttons
+  widgets/plasmoidheading.svgz  header and footer backgrounds made transparent

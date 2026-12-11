@@ -6,11 +6,11 @@
                 "Name": "Andelib"
             }
         ],
-        "Description": "A rounded theme for Plasma with transparency and blur that follows all color scheme",
+        "Description": "Vapor look with inset tool buttons, following the active color scheme and accent color",
         "Id": "Frosted-Breeze",
-        "License": "GPL-2.0+",
+        "License": "GPL-3.0-or-later",
         "Name": "Frosted Breeze",
-        "Version": "2.3.3"
+        "Version": "2.4.0"
     },
     "X-Plasma-API": "5.0"
 }
